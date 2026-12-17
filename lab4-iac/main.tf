@@ -59,8 +59,6 @@ resource "azurerm_storage_account" "lab" {
 
   allow_nested_items_to_be_public = false
 
-  public_network_access = false
-
   public_network_access_enabled = false
 
   min_tls_version = "TLS1_2"
