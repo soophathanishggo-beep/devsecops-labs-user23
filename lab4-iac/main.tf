@@ -1,7 +1,6 @@
 data "azurerm_resource_group" "lab" {
 
   name = "rg-devsecops-${var.student_id}"
-  # rg-devsecops-user23
 }
 
 
